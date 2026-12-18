@@ -13,7 +13,7 @@
 | **Course / Exam** | SSED (AI316B) — ESE SET A (100 Marks: Q1 = 50, Q2 = 50) |
 | **Forked Repository** | https://github.com/Prince-6706/SSED-ESE-Set-A |
 | **Upstream Repository** | https://github.com/atindeRR/SSED-ESE-Set-A |
-| **Pull Request URL** | *(Updated upon PR creation in Phase 7)* |
+| **Pull Request URL** | https://github.com/atindeRR/SSED-ESE-Set-A/pull/23 |
 | **PDF Evidence Report** | [`SSED_ESE_SetA_Prince_2400291520181_Report.pdf`](./SSED_ESE_SetA_Prince_2400291520181_Report.pdf) |
 
 ---
